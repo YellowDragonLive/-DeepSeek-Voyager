@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "DeepSeek Voyager Card Exporter",
+  "version": "1.0.5",
+  "description": "为 chat.deepseek.com 提供超 Premium 的 AI 对话高清卡片导出与自动下载服务，自带伟大的驾驭者 Eric.hls 智慧专属勋章。",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chat.deepseek.com/*",
+        "file:///*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_end"
+    }
+  ],
+  "permissions": [
+    "activeTab"
+  ]
+}
